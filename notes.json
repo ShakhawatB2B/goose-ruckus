@@ -1,0 +1,19 @@
+{
+  "version": "1.1",
+  "message": "",
+  "notes": [
+    {"v": "1.1", "n": [
+      "Big ponds run much faster: all the geese are now drawn together, so 80 rivals cost about the same as 10.",
+      "On slower devices the game lowers its resolution a little to keep play smooth.",
+      "Tips on your first match show you how to slide, honk and dunk.",
+      "After a match, Enter starts the next one.",
+      "Copies you download now tell you when a new version is out."
+    ]},
+    {"v": "1.0", "n": [
+      "First version to share with friends.",
+      "Endless waves: rivals keep coming, the ice refreezes after each wave, and a giant goose turns up every fifth wave.",
+      "Collisions crack the ice, so fights bring the floor down.",
+      "More than 30 settings to change how the game plays."
+    ]}
+  ]
+}
